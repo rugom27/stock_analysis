@@ -1,0 +1,14 @@
+[project]
+name = "stock-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.10.3",
+    "pandas>=2.3.1",
+    "plotly>=6.2.0",
+    "sqlalchemy>=2.0.41",
+    "streamlit>=1.47.1",
+    "yfinance>=0.2.65",
+]
